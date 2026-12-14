@@ -80,7 +80,7 @@ https://nainaistar.hatenablog.com/
 https://speakerdeck.com/hirotokirimaru
 
 # Lapras Score
-![lapras_score](https://media.lapras.com/media/public_setting/JFCUKEW/85880a8cf7c54069a702c7ca0fe92b05.png)
+![lapras_score](https://media.lapras.com/media/public_setting/JFCUKEW/f0028f21cfcc4db0bde01a3e56bded69.png)
 
 <!-- 一旦 公式側は停止 -->
 <!--START_SECTION:lapras-card-->
@@ -207,7 +207,7 @@ https://nainaistar.hatenablog.com/
 https://speakerdeck.com/hirotokirimaru
   
 # LaprasのScore
-![lapras_score](https://media.lapras.com/media/public_setting/JFCUKEW/85880a8cf7c54069a702c7ca0fe92b05.png)
+![lapras_score](https://media.lapras.com/media/public_setting/JFCUKEW/f0028f21cfcc4db0bde01a3e56bded69.png)
 
 <!-- 一旦 公式側は停止 -->
 <!--START_SECTION:lapras-card-->
